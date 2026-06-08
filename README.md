@@ -200,18 +200,6 @@ This portfolio includes basic mapping to MITRE ATT&CK techniques where applicabl
 
 ---
 
-## Planned Projects
-
-| Project | Focus Area | Status |
-|---|---|---|
-| Malware Traffic Analysis | Wireshark, PCAP analysis, IOC extraction | Planned |
-| Suspicious PowerShell Detection | Windows logs, command-line analysis | Planned |
-| Sysmon Detection Lab | Sysmon, Windows telemetry, detection logic | Planned |
-| Basic Incident Response Playbook | SOC workflow, escalation, containment | Planned |
-| Sigma Rule Practice | Detection engineering fundamentals | Planned |
-
----
-
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/marin-jozanovic/)
